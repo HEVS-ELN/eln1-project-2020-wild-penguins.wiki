@@ -4,3 +4,7 @@ De ce fait, nous avons choisis une fréquence de **5kHz** ce qui veut dire que n
 <p align="center"> 
 <img src="https://github.com/HEVS-ELN/eln1-project-2020-wild-penguins/blob/master/images/plotInterp1.png?raw=true">
 </p>
+# Simulation sur LtSpice
+<p align="center"> 
+<img src="https://github.com/HEVS-ELN/eln1-project-2020-wild-penguins/blob/master/images/SimulGraph5Khz.png?raw=true">
+</p>
