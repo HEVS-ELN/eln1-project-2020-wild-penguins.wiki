@@ -17,3 +17,7 @@ Nous avons calculé Rpr et C (Cpr) :
 ![](https://github.com/HEVS-ELN/eln1-project-2020-wild-penguins/blob/master/images/RprEtCprProbe.png?raw=true)
 
 Pour calculer la valeure réelle de Cpr et de Rpr, il faut enlever Rprobe et Cprobe
+
+![](https://github.com/HEVS-ELN/eln1-project-2020-wild-penguins/blob/master/images/plotMeasureProb.png?raw=true)
+
+![](https://github.com/HEVS-ELN/eln1-project-2020-wild-penguins/blob/master/images/plotPhaseMeasureProb.png)
