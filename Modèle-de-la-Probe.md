@@ -1,26 +1,36 @@
 
 Dans cette partie, nous allons étudier le modèle de notre Probe.
 
-![](https://github.com/HEVS-ELN/eln1-project-2020-wild-penguins/blob/master/images/circuitProbe.png?raw=true)
+<p align="center"> 
+<img src="https://raw.githubusercontent.com/HEVS-ELN/eln1-project-2020-wild-penguins/master/images/circuitProbe.png">
+</p>
 
 Pour ce faire, nous avons calculé la fonction de tranfert : 
 
-![](https://github.com/HEVS-ELN/eln1-project-2020-wild-penguins/blob/master/images/fonctionDeTransfertProbe.png?raw=true)
+<p align="center"> 
+<img src="https://github.com/HEVS-ELN/eln1-project-2020-wild-penguins/blob/master/images/fonctionDeTransfertProbe.png">
+</p>
 
 Nous avons calculé l'argument et l'amplitude de la fonction de transfert.
 
-![](https://github.com/HEVS-ELN/eln1-project-2020-wild-penguins/blob/master/images/amplitudeProbe.png?raw=true)
-
-![](https://github.com/HEVS-ELN/eln1-project-2020-wild-penguins/blob/master/images/argumentProbe.png?raw=true)
+<p align="center"> 
+<img src="https://github.com/HEVS-ELN/eln1-project-2020-wild-penguins/blob/master/images/amplitudeProbe.png">
+<img src="https://github.com/HEVS-ELN/eln1-project-2020-wild-penguins/blob/master/images/argumentProbe.png">
+</p>
 
 Nous avons calculé Rpr et C (Cpr) :
 
-![](https://github.com/HEVS-ELN/eln1-project-2020-wild-penguins/blob/master/images/RprEtCprProbe.png?raw=true)
+<p align="center"> 
+<img src="https://github.com/HEVS-ELN/eln1-project-2020-wild-penguins/blob/master/images/RprEtCprProbe.png">
+</p>
 
 Pour calculer la valeure réelle de Cpr et de Rpr, il faut enlever Rprobe et Cprobe
 
-![](https://github.com/HEVS-ELN/eln1-project-2020-wild-penguins/blob/master/images/question6.png?raw=true)
+<p align="center"> 
+<img src="https://github.com/HEVS-ELN/eln1-project-2020-wild-penguins/blob/master/images/question6.png">
+</p>
 
-![](https://github.com/HEVS-ELN/eln1-project-2020-wild-penguins/blob/master/images/plotMeasureProb.png?raw=true)
-
-![](https://github.com/HEVS-ELN/eln1-project-2020-wild-penguins/blob/master/images/plotPhaseMeasureProb.png)
+<p align="center">
+<img src="https://github.com/HEVS-ELN/eln1-project-2020-wild-penguins/blob/master/images/plotMeasureProb.png">
+<img src="https://github.com/HEVS-ELN/eln1-project-2020-wild-penguins/blob/master/images/plotPhaseMeasureProb.png">
+</p>
