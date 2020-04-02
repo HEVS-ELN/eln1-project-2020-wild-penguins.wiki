@@ -2,6 +2,8 @@
 <p align="center"> 
 <img src="https://raw.githubusercontent.com/HEVS-ELN/eln1-project-2020-wild-penguins/master/images/circuitProbe.png">
 </p>
+
+# Fonction de transfert, argument, amplitude, Cpr et Rpr
 Dans cette partie, nous allons étudier le modèle de notre Probe.
 Pour ce faire, nous avons calculé la fonction de transfert de ce circuit : 
 
@@ -28,6 +30,7 @@ Pour calculer la valeur réelle de Cpr et de Rpr, il faut enlever Rprobe et Cpro
 <img src="https://github.com/HEVS-ELN/eln1-project-2020-wild-penguins/blob/master/images/question6.png">
 </p>
 
+# Plot des mesures sur MatLab
 <p align="center">
 <img src="https://github.com/HEVS-ELN/eln1-project-2020-wild-penguins/blob/master/images/plotMeasureProb.png">
 <img src="https://github.com/HEVS-ELN/eln1-project-2020-wild-penguins/blob/master/images/plotPhaseMeasureProb.png">
