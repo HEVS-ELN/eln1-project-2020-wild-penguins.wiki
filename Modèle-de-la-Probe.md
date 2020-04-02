@@ -1,11 +1,9 @@
-
-Dans cette partie, nous allons étudier le modèle de notre Probe.
-
+# Schématique
 <p align="center"> 
 <img src="https://raw.githubusercontent.com/HEVS-ELN/eln1-project-2020-wild-penguins/master/images/circuitProbe.png">
 </p>
-
-Pour ce faire, nous avons calculé la fonction de tranfert : 
+Dans cette partie, nous allons étudier le modèle de notre Probe.
+Pour ce faire, nous avons calculé la fonction de transfert de ce circuit : 
 
 <p align="center"> 
 <img src="https://github.com/HEVS-ELN/eln1-project-2020-wild-penguins/blob/master/images/fonctionDeTransfertProbe.png">
@@ -18,13 +16,13 @@ Nous avons calculé l'argument et l'amplitude de la fonction de transfert.
 <img src="https://github.com/HEVS-ELN/eln1-project-2020-wild-penguins/blob/master/images/argumentProbe.png">
 </p>
 
-Nous avons calculé Rpr et C (Cpr) :
+Nous avons calculé Rpr et Cpr :
 
 <p align="center"> 
 <img src="https://github.com/HEVS-ELN/eln1-project-2020-wild-penguins/blob/master/images/RprEtCprProbe.png">
 </p>
 
-Pour calculer la valeure réelle de Cpr et de Rpr, il faut enlever Rprobe et Cprobe
+Pour calculer la valeur réelle de Cpr et de Rpr, il faut enlever Rprobe et Cprobe
 
 <p align="center"> 
 <img src="https://github.com/HEVS-ELN/eln1-project-2020-wild-penguins/blob/master/images/question6.png">
